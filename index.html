@@ -1,0 +1,116 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy New Year 2027 | Parham</title>
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;min-height:100vh;overflow:hidden;
+ display:flex;align-items:center;justify-content:center;
+ flex-direction:column;text-align:center;
+ font-family:Georgia,serif;color:#fff;
+ background:radial-gradient(ellipse at center,#243b55,#101323 65%,#080b16);
+}
+h1{
+ font-size:clamp(2.2rem,7vw,4.5rem);
+ margin:15px 15px 8px;color:#ffe7a3;
+ text-shadow:0 0 25px #ffc65c;
+}
+p{
+ font-size:clamp(1rem,3vw,1.3rem);
+ max-width:600px;line-height:1.7;margin:8px 24px;
+}
+.from{
+ color:#ffd98c;margin-top:20px;
+ font-size:1.3rem;line-height:1.8;
+ text-shadow:0 0 12px #ffc65c;
+}
+.flower{position:relative;width:190px;height:230px;margin-top:20px}
+.stem{
+ position:absolute;width:7px;height:130px;
+ background:linear-gradient(#6fd47b,#176b43);
+ left:92px;top:90px;border-radius:10px;
+ transform:scaleY(0);transform-origin:top;
+ animation:grow 2s 1s forwards;
+}
+.leaf{
+ position:absolute;width:55px;height:25px;
+ background:#45b96c;border-radius:100% 0 100% 0;
+ top:160px;left:94px;
+ transform:rotate(-25deg) scale(0);
+ animation:leaf 1s 2.5s forwards;
+}
+.leaf.left{
+ left:43px;top:185px;
+ transform:rotate(30deg) scale(0);
+ animation:leafLeft 1s 2.7s forwards;
+}
+.center{
+ position:absolute;width:38px;height:38px;
+ border-radius:50%;background:#ffb52e;
+ left:76px;top:66px;z-index:2;
+ transform:scale(0);animation:pop 1s 2s forwards;
+ box-shadow:0 0 25px #ffca55;
+}
+.petal{
+ position:absolute;width:48px;height:75px;
+ left:71px;top:12px;border-radius:50%;
+ background:linear-gradient(#ffb7dc,#e94b9b);
+ transform-origin:50% 65px;
+ transform:rotate(var(--r)) scale(0);
+ animation:bloom 1s 1.8s forwards;
+}
+@keyframes bloom{to{transform:rotate(var(--r)) scale(1)}}
+@keyframes grow{to{transform:scaleY(1)}}
+@keyframes leaf{to{transform:rotate(-25deg) scale(1)}}
+@keyframes leafLeft{to{transform:rotate(30deg) scale(1)}}
+@keyframes pop{to{transform:scale(1)}}
+.spark{
+ position:absolute;color:#ffe59b;
+ animation:twinkle 2s infinite alternate;
+}
+@keyframes twinkle{
+ from{opacity:.2;transform:scale(.6)}
+ to{opacity:1;transform:scale(1.3)}
+}
+</style>
+</head>
+<body>
+
+<div class="flower">
+ <div class="stem"></div>
+ <div class="leaf"></div>
+ <div class="leaf left"></div>
+ <div class="petal" style="--r:0deg"></div>
+ <div class="petal" style="--r:45deg"></div>
+ <div class="petal" style="--r:90deg"></div>
+ <div class="petal" style="--r:135deg"></div>
+ <div class="petal" style="--r:180deg"></div>
+ <div class="petal" style="--r:225deg"></div>
+ <div class="petal" style="--r:270deg"></div>
+ <div class="petal" style="--r:315deg"></div>
+ <div class="center"></div>
+</div>
+
+<div class="spark" style="top:15%;left:15%">✦</div>
+<div class="spark" style="top:25%;right:17%">✧</div>
+<div class="spark" style="bottom:20%;left:20%">✦</div>
+<div class="spark" style="bottom:15%;right:15%">✧</div>
+
+<h1>Happy New Year 2027!</h1>
+
+<p>
+May your year bloom with happiness, love,
+success and beautiful moments.
+</p>
+
+<div class="from">
+Best wishes,<br>
+From Parham ❤️
+</div>
+
+</body>
+</html>
